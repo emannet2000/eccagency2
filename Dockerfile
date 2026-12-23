@@ -55,6 +55,10 @@ COPY --from=builder --chown=nextjs:nodejs \
 COPY --from=builder --chown=nextjs:nodejs \
     /app/.next/static ./.next/static
 
+
+COPY --chown=nextjs:nodejs docker-entrypoint.sh ./docker-entrypoint.sh
+
+RUN chmod +x ./docker-entrypoint.sh
 # Create writable application data directory
 RUN mkdir -p /app/data \
     && chown -R nextjs:nodejs /app/data
