@@ -1,4 +1,4 @@
- 
+
 # ==========================================
 # Stage 1: Dependencies
 # ==========================================
@@ -55,8 +55,13 @@ COPY --from=builder --chown=nextjs:nodejs \
 COPY --from=builder --chown=nextjs:nodejs \
     /app/.next/static ./.next/static
 
+# Create writable application data directory
+RUN mkdir -p /app/data \
+    && chown -R nextjs:nodejs /app/data
+
 USER nextjs
 
 EXPOSE 3000
 
 CMD ["node", "server.js"]
+
