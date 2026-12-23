@@ -1,0 +1,143 @@
+{
+  "alberta": [
+    "/media/schools/domestic-alberta-01.png",
+    "/media/schools/domestic-alberta-02.png",
+    "/media/schools/domestic-alberta-03.png",
+    "/media/schools/domestic-alberta-04.png",
+    "/media/schools/domestic-alberta-05.png",
+    "/media/schools/domestic-alberta-06.png",
+    "/media/schools/domestic-alberta-07.png",
+    "/media/schools/domestic-alberta-08.png",
+    "/media/schools/domestic-alberta-09.jpg",
+    "/media/schools/domestic-alberta-10.png",
+    "/media/schools/domestic-alberta-11.png",
+    "/media/schools/domestic-alberta-12.png"
+  ],
+  "bc": [
+    "/media/schools/domestic-bc-01.png",
+    "/media/schools/domestic-bc-02.png",
+    "/media/schools/domestic-bc-03.png",
+    "/media/schools/domestic-bc-04.png",
+    "/media/schools/domestic-bc-05.png",
+    "/media/schools/domestic-bc-06.png",
+    "/media/schools/domestic-bc-07.png"
+  ],
+  "manitoba": [
+    "/media/schools/domestic-manitoba-01.png",
+    "/media/schools/domestic-manitoba-02.png",
+    "/media/schools/domestic-manitoba-03.png",
+    "/media/schools/domestic-manitoba-04.png"
+  ],
+  "ontario": [
+    "/media/schools/domestic-ontario-01.png",
+    "/media/schools/domestic-ontario-02.png",
+    "/media/schools/domestic-ontario-03.png",
+    "/media/schools/domestic-ontario-04.png",
+    "/media/schools/domestic-ontario-05.png",
+    "/media/schools/domestic-ontario-06.png",
+    "/media/schools/domestic-ontario-07.png",
+    "/media/schools/domestic-ontario-08.png",
+    "/media/schools/domestic-ontario-09.png",
+    "/media/schools/domestic-ontario-10.png",
+    "/media/schools/domestic-ontario-11.png",
+    "/media/schools/domestic-ontario-12.png",
+    "/media/schools/domestic-ontario-13.png",
+    "/media/schools/domestic-ontario-14.png",
+    "/media/schools/domestic-ontario-15.png",
+    "/media/schools/domestic-ontario-16.png",
+    "/media/schools/domestic-ontario-17.png",
+    "/media/schools/domestic-ontario-18.png",
+    "/media/schools/domestic-ontario-19.png"
+  ],
+  "sask": [],
+  "usa": [
+    "/media/schools/international-usa-01.png",
+    "/media/schools/international-usa-02.png",
+    "/media/schools/international-usa-03.png",
+    "/media/schools/international-usa-04.png",
+    "/media/schools/international-usa-05.png",
+    "/media/schools/international-usa-06.png",
+    "/media/schools/international-usa-07.png",
+    "/media/schools/international-usa-08.png",
+    "/media/schools/international-usa-09.png",
+    "/media/schools/international-usa-10.png",
+    "/media/schools/international-usa-11.png",
+    "/media/schools/international-usa-12.png",
+    "/media/schools/international-usa-13.png",
+    "/media/schools/international-usa-14.png",
+    "/media/schools/international-usa-15.png",
+    "/media/schools/international-usa-16.png",
+    "/media/schools/international-usa-17.png",
+    "/media/schools/international-usa-18.png",
+    "/media/schools/international-usa-19.png",
+    "/media/schools/international-usa-20.png",
+    "/media/schools/international-usa-21.png",
+    "/media/schools/international-usa-22.png",
+    "/media/schools/international-usa-23.png",
+    "/media/schools/international-usa-24.png",
+    "/media/schools/international-usa-25.png",
+    "/media/schools/international-usa-26.png",
+    "/media/schools/international-usa-27.png",
+    "/media/schools/international-usa-28.png",
+    "/media/schools/international-usa-29.png",
+    "/media/schools/international-usa-30.png"
+  ],
+  "germany": [
+    "/media/schools/international-germany-01.png"
+  ],
+  "paris": [
+    "/media/schools/international-paris-01.png",
+    "/media/schools/international-paris-02.png",
+    "/media/schools/international-paris-03.png",
+    "/media/schools/international-paris-04.png",
+    "/media/schools/international-paris-05.png",
+    "/media/schools/international-paris-06.png",
+    "/media/schools/international-paris-07.png"
+  ],
+  "dubai": [
+    "/media/schools/international-dubai-01.png",
+    "/media/schools/international-dubai-02.png",
+    "/media/schools/international-dubai-03.png",
+    "/media/schools/international-dubai-04.png",
+    "/media/schools/international-dubai-05.png"
+  ],
+  "europe": [
+    "/media/schools/international-europe-01.png"
+  ],
+  "uk": [
+    "/media/schools/international-uk-01.png",
+    "/media/schools/international-uk-02.png"
+  ],
+  "australia": [
+    "/media/schools/international-australia-01.png",
+    "/media/schools/international-australia-02.png",
+    "/media/schools/international-australia-03.png",
+    "/media/schools/international-australia-04.png",
+    "/media/schools/international-australia-05.png",
+    "/media/schools/international-australia-06.png",
+    "/media/schools/international-australia-07.png",
+    "/media/schools/international-australia-08.png",
+    "/media/schools/international-australia-09.png",
+    "/media/schools/international-australia-10.png",
+    "/media/schools/international-australia-11.png",
+    "/media/schools/international-australia-12.png",
+    "/media/schools/international-australia-13.png",
+    "/media/schools/international-australia-14.png",
+    "/media/schools/international-australia-15.png",
+    "/media/schools/international-australia-16.png",
+    "/media/schools/international-australia-17.png",
+    "/media/schools/international-australia-18.png",
+    "/media/schools/international-australia-19.png",
+    "/media/schools/international-australia-20.png",
+    "/media/schools/international-australia-21.png",
+    "/media/schools/international-australia-22.png",
+    "/media/schools/international-australia-23.png",
+    "/media/schools/international-australia-24.png",
+    "/media/schools/international-australia-25.png",
+    "/media/schools/international-australia-26.png",
+    "/media/schools/international-australia-27.png"
+  ],
+  "india": [
+    "/media/schools/international-india-01.jpg"
+  ]
+}
