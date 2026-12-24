@@ -74,3 +74,4 @@ The SQLite database is created on first use, seeded with programs, destinations,
 ## Assets
 
 All brand images, school logos, team photos, event photos and Poppins font files are served locally from `public/media` and `public/fonts`. No external network connection is required.
+# eccagency2
