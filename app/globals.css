@@ -922,19 +922,18 @@ a.chip:hover {
 .brand-mark {
   width: 48px;
   height: 48px;
-  border-radius: 14px;
+  border-radius: 50%;
   overflow: hidden;
-  background: #fff;
+  background: transparent;
   display: grid;
   place-items: center;
   flex: none;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
 }
 
 .brand-mark img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .brand-text {
@@ -3649,9 +3648,10 @@ a.chip:hover {
 }
 
 .team-fallback-logo {
-  width: 64px;
-  height: 64px;
-  border-radius: 18px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: contain;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
 }
 
@@ -6840,13 +6840,13 @@ a.chip:hover {
 }
 
 .brand-mark-dark {
-  background: #fff;
+  background: transparent;
 }
 
 .brand-mark-sm {
   width: 40px;
   height: 40px;
-  border-radius: 12px;
+  border-radius: 50%;
 }
 
 /* ==========================================================================
@@ -8668,7 +8668,7 @@ a.chip:hover {
   .brand-mark {
     width: 42px;
     height: 42px;
-    border-radius: 12px;
+    border-radius: 50%;
   }
 
   .brand-text strong {

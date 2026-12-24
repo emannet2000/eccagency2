@@ -219,7 +219,7 @@ export function AdminPage() {
         <div className="admin-gate-top">
           <Link href="/" className="brand" aria-label="Back to ECC website">
             <span className="brand-mark brand-mark-dark">
-              <img src="/media/brand/ecc-logo.jpg" alt="" width={42} height={42} />
+              <img src="/media/brand/ecc-mark.webp" alt="" width={42} height={42} />
             </span>
             <span className="brand-text brand-text-light">
               <strong>
@@ -290,7 +290,7 @@ export function AdminPage() {
         <div className="admin-topbar-inner">
           <Link href="/" className="brand" aria-label="ECC website">
             <span className="brand-mark brand-mark-sm">
-              <img src="/media/brand/ecc-logo.jpg" alt="" width={38} height={38} />
+              <img src="/media/brand/ecc-mark.webp" alt="" width={38} height={38} />
             </span>
             <span className="brand-text brand-text-light">
               <strong>

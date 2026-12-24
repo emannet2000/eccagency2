@@ -101,8 +101,9 @@ export function Header() {
   return (
     <header className="orig-header">
       <div className="orig-header-row">
-        <Link href="/" className="orig-logo" aria-label="ECC Agency — home">
-          <img src="/media/brand/ecc-logo.jpg" alt="ECC Agency" width={150} height={150} />
+        <Link href="/" className="orig-logo" aria-label="ECC Consulting Global — home">
+          <img className="orig-logo-lockup" src="/media/brand/ecc-logo.webp" alt="ECC Consulting Global" width={179} height={78} />
+          <img className="orig-logo-mark" src="/media/brand/ecc-mark.webp" alt="" width={56} height={56} />
         </Link>
 
         <div className="orig-header-main">
@@ -175,7 +176,7 @@ export function Header() {
           <button type="button" className="orig-mobile-backdrop" aria-label="Close menu" onClick={() => setOpen(false)} />
           <aside className="orig-mobile-panel" role="dialog" aria-modal="true" aria-label="Site navigation">
             <div className="orig-mobile-head">
-              <img src="/media/brand/ecc-logo.jpg" alt="ECC Agency" width={48} height={48} />
+              <img src="/media/brand/ecc-logo.webp" alt="ECC Consulting Global" width={128} height={56} />
               <button type="button" className="orig-mobile-close" aria-label="Close menu" onClick={() => setOpen(false)}>
                 <X size={22} aria-hidden="true" />
               </button>

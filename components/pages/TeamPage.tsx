@@ -22,7 +22,7 @@ export function TeamCard({ member }: { member: TeamMember }) {
           <img src={member.photo} alt={member.name} loading="lazy" width={640} height={760} />
         ) : (
           <div className="team-photo-fallback" aria-hidden="true">
-            <img src="/media/brand/ecc-logo.jpg" alt="" className="team-fallback-logo" />
+            <img src="/media/brand/ecc-mark.webp" alt="" className="team-fallback-logo" />
             <span className="team-fallback-initials">{initials || "EC"}</span>
           </div>
         )}

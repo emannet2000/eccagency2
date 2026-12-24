@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: your-app-name          # Replace with your service name
+    name: ecc-agency          # Replace with your service name
     runtime: docker
     plan: starter                # Adjust as needed (free / starter / standard)
     region: oregon               # Optional: ohio / virginia / frankfurt / singapore
