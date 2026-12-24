@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-case "$1" in
+case "${1:-}" in
   /app/docker-entrypoint.sh|docker-entrypoint.sh) shift ;;
 esac
 
