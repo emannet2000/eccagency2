@@ -1,6 +1,10 @@
 #!/bin/sh
 set -eu
 
+case "$1" in
+  /app/docker-entrypoint.sh|docker-entrypoint.sh) shift ;;
+esac
+
 DATA_DIR="$(dirname "${DATABASE_PATH:-./data/ecc.db}")"
 
 mkdir -p "$DATA_DIR"
