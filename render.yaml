@@ -1,15 +1,21 @@
 services:
   - type: web
-    name: ecc-agency          # Replace with your service name
+    name: ecc-agency
     runtime: docker
-    plan: starter                # Adjust as needed (free / starter / standard)
-    region: oregon               # Optional: ohio / virginia / frankfurt / singapore
+    plan: starter
+    region: oregon
     dockerfilePath: ./Dockerfile
     dockerContext: .
-    dockerCommand: /app/docker-entrypoint.sh   # Key: full path + original command
+    dockerCommand: /app/docker-entrypoint.sh
     healthCheckPath: /
     envVars:
       - key: NODE_ENV
         value: production
-      - key: PORT
-        value: 10000
+      - key: DATABASE_PATH
+        value: /app/data/ecc.db
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+    disk:
+      name: ecc-data
+      mountPath: /app/data
+      sizeGB: 1
